@@ -21,6 +21,30 @@ This project solves that problem by implementing a Retrieval-Augmented Generatio
 
 ---
 
+## Application Screenshots
+
+### Home Screen
+
+![Home Screen](screenshots/home.png)
+
+---
+
+### Banking Chat
+
+![Chat Interface](screenshots/query.png)
+
+---
+
+### Source Viewer
+
+![Source Viewer](screenshots/source_chunk.png)
+
+---
+
+### API's
+
+![API's](screenshots/api.png)
+
 # 🎯 Problem Statement
 
 Banking institutions manage large volumes of:

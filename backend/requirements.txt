@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-multipart
+pydantic
+langchain-core
+langchain-community
+langchain-chroma
+langchain-huggingface
+langchain-ollama
+langchain-text-splitters
+pypdf
+sentence-transformers
+rank-bm25
+pyspellchecker

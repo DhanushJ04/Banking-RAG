@@ -281,6 +281,60 @@ Source Attribution
 
 - Cross Encoder Models
 
+## Infrastructure
+
+- Docker
+- Docker Compose
+
+---
+
+# 🐳 Docker Support
+
+The Banking RAG Assistant is fully containerized using Docker, enabling consistent deployment across environments.
+
+### Docker Architecture
+
+Frontend (React + Vite)
+        ↓
+Backend (FastAPI + LangChain)
+        ↓
+ChromaDB Vector Store
+        ↓
+Ollama (Llama 3.2)
+
+### Docker Components
+
+- Dockerized FastAPI Backend
+- Dockerized React Frontend
+- Docker Compose Orchestration
+- Persistent ChromaDB Storage
+- Persistent Uploaded Document Storage
+- Host-Based Ollama Integration
+
+### Benefits
+
+- One-command startup using Docker Compose
+- Consistent development and deployment environments
+- Simplified dependency management
+- Easy portability across systems
+- Production-ready containerized architecture
+
+### Run with Docker
+
+```bash
+docker compose build
+docker compose up
+```
+
+Frontend:
+http://localhost:5173
+
+Backend:
+http://localhost:8000
+
+API Docs:
+http://localhost:8000/docs
+
 ---
 
 # 📂 Project Structure
@@ -419,12 +473,15 @@ Conversation Memory
 
 ## Phase 34
 
-Production Hardening
+Production Hardening & Deployment
 
 - PDF Validation
 - Upload Restrictions
 - File Size Limits
 - Configuration Management
+- Docker Containerization
+- Docker Compose Deployment
+- Ollama Container Integration
 
 ---
 

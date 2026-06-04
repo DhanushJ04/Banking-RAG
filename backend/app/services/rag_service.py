@@ -4,7 +4,7 @@ from langchain_core.prompts import ChatPromptTemplate
 
 from app.chains.rag_chain import ask_banking_question
 from app.embeddings.embedder import embeddings
-from app.config import OLLAMA_MODEL
+from app.config import OLLAMA_MODEL, OLLAMA_BASE_URL
 
 
 # =========================
@@ -22,7 +22,8 @@ db = Chroma(
 # =========================
 
 llm = ChatOllama(
-    model=OLLAMA_MODEL
+    model=OLLAMA_MODEL,
+    base_url=OLLAMA_BASE_URL,
 )
 
 

@@ -4,6 +4,10 @@
 
 OLLAMA_MODEL = "llama3.2:1b"
 
+OLLAMA_BASE_URL = (
+    "http://host.docker.internal:11434"
+)
+
 # =========================
 # CHROMA
 # =========================

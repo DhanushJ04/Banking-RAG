@@ -12,6 +12,7 @@ from app.services.query_corrector import correct_query
 from app.config import (
     CHROMA_DB_DIR,
     OLLAMA_MODEL,
+    OLLAMA_BASE_URL,
     TOP_K,
     FETCH_K
 )
@@ -45,6 +46,7 @@ retriever = db.as_retriever(
 
 llm = ChatOllama(
     model=OLLAMA_MODEL,
+    base_url=OLLAMA_BASE_URL,
     temperature=0
 )
 
